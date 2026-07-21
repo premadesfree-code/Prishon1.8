@@ -1,0 +1,65 @@
+# ============================================================
+# PurchaseEnchant — opened when a player clicks an enchantment in EnchantGUI.
+# %enchant% and %tokens_to_remove% are replaced dynamically.
+# ============================================================
+title: "&8Purchase %enchant%"
+rows: 3
+
+items:
+  '1':
+    material: STAINED_GLASS_PANE
+    data: 7
+    name: "&7Decorative"
+    lore:
+      - "&7Decorative item"
+    slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  '2':
+    material: STAINED_GLASS_PANE
+    data: 5
+    name: "&a&lBUY +1 Level"
+    lore:
+      - "&7Click to buy 1 level"
+      - "&6Cost: &e%tokens_to_remove% tokens"
+    slot: 11
+    action: PURCHASE_LEVELS
+    quantity: 1
+  '3':
+    material: STAINED_GLASS_PANE
+    data: 5
+    name: "&a&lBUY +50 Levels"
+    lore:
+      - "&7Click to buy 50 levels"
+      - "&6Cost: &e%tokens_to_remove% tokens"
+    slot: 12
+    action: PURCHASE_LEVELS
+    quantity: 50
+  '4':
+    material: STAINED_GLASS_PANE
+    data: 5
+    name: "&a&lBUY +100 Levels"
+    lore:
+      - "&7Click to buy 100 levels"
+      - "&6Cost: &e%tokens_to_remove% tokens"
+    slot: 13
+    action: PURCHASE_LEVELS
+    quantity: 100
+  '5':
+    material: STAINED_GLASS_PANE
+    data: 5
+    name: "&a&lBUY +500 Levels"
+    lore:
+      - "&7Click to buy 500 levels"
+      - "&6Cost: &e%tokens_to_remove% tokens"
+    slot: 14
+    action: PURCHASE_LEVELS
+    quantity: 500
+  '6':
+    material: STAINED_GLASS_PANE
+    data: 5
+    name: "&a&lBUY MAX Levels"
+    lore:
+      - "&7Click to buy max affordable levels"
+      - "&6Cost: &e%tokens_to_remove% tokens"
+    slot: 15
+    action: PURCHASE_LEVELS
+    quantity: MAX

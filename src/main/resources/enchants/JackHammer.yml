@@ -1,0 +1,42 @@
+# ============================================================
+# JackHammer — custom enchantment.
+# On activation, breaks a full horizontal layer (same Y) of the
+# mine zone the player is currently in. Bedrock is preserved.
+# ============================================================
+Item-In-GUI:
+  raw-name: "JackHammer"
+  name: "&b&lJackHammer"
+  material: ANVIL
+  data: 0
+  slot: 41
+  lore:
+    - "&bBreaks an entire layer of the mine on activation"
+    - "&bClick here to Purchase it!"
+
+enchantment-information:
+  pickaxeLevelRequired: "1"
+  max-level: "500"
+  initialCost: "20"
+  increaseCostBy: "10"
+  chance: 0.05
+  amountToGive: "level * 0.02"
+  max-chance: 0.5
+  count-blocks: true
+  # Feature 2 — when true, JackHammer awards TokenHammer tokens for every
+  # block in the broken layer (single transaction, reusing TokenHammer math).
+  tokenhammer-count: true
+
+messages:
+  not-pickaxe-level-required:
+    enabled: true
+    message:
+      - "&c&lSorry! &cYou need a higher Pickaxe Level to unlock this Enchant!"
+  no-tokens:
+    enabled: true
+    message:
+      - "&c&lSorry! &cYou need more Tokens :("
+  activated:
+    enabled: true
+    message:
+      - "&b&lJACK HAMMER ENCHANT ACTIVATED"
+      - "&bBroke a full layer of the mine!"

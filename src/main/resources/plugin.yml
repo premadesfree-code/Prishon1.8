@@ -1,0 +1,28 @@
+name: CustomPickaxe
+version: 1.0.0
+main: com.custompickaxe.CustomPickaxe
+api-version: 1.8
+author: CustomPickaxe
+description: Feature-rich mining plugin with custom enchants, pickaxe levels, token economy, and zone-restricted enchantments.
+
+commands:
+  enchantwand:
+    description: Gives the executing player the enchant zone selection wand.
+    usage: /enchantwand
+  tokens:
+    description: Built-in token economy management.
+    usage: /tokens give|take|balance [player] [amount]
+  custompickaxe:
+    description: Reload plugin configuration.
+    usage: /custompickaxe reload
+
+permissions:
+  custompickaxe.staff:
+    description: Allows use of the enchant zone wand.
+    default: op
+  custompickaxe.tokens.admin:
+    description: Allows giving/taking tokens and checking other players' balances.
+    default: op
+  custompickaxe.admin:
+    description: Allows reloading the plugin configuration.
+    default: op
